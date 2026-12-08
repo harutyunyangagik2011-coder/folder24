@@ -278,6 +278,17 @@ footer{
 .div3{
     margin-top: 30px;
 }
+
+
+.div4, .div4--d{
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    
+}
+.div4{
+    margin-top: 30px;
+}
 .container{
     width: 100%;
     margin: 0 auto;
