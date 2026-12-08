@@ -253,7 +253,7 @@ footer{
     width: 195px;
     height: 83px;
 }
-.footer--d1-p, .footer--d1d1-s, .footer--d1d2-s, .footer--d1d3-s, .footer--d1d3-p, .div2--d a{
+.footer--d1-p, .footer--d1d1-s, .footer--d1d2-s, .footer--d1d3-s, .footer--d1d3-p, .div2--d a, .div3--d a{
      color: var(--black-color);
   font-family: "Popins", sans-serif;
     font-size: 18px;
@@ -280,7 +280,7 @@ footer{
 .div2{
     margin-top: 30px;
 }
-.div2--h3, .div3--h3{
+.div2--h3, .div3--h3, .div4--h3{
     color: var(--black-color);
   font-family: "Popins", sans-serif;
     font-size: 22px;
