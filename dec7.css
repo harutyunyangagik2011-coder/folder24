@@ -3,3 +3,143 @@
     padding: 0;
     box-sizing: border-box;
 }
+:root{
+    --black-color: rgba(22, 32, 95, 1);
+    --yellow-color: rgba(242, 203, 0, 1);
+}
+a{
+    text-decoration: none;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 10px;
+}
+nav{
+    display: flex;
+    align-items: center;
+    gap: 34px;
+}
+nav a{
+    color: var(--black-color);
+    font-family: "Popins", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+.si{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.header--div{
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+.header--div_button{
+    padding: 7.5px 13px 11.5px 21px;
+    border-radius: 8px;
+    border: 2px solid black;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    font-family: "Popins", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: var(--black-color);
+}
+.header--div_a{
+   font-family: "Popins", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: var(--black-color); 
+}
+#menu {
+    background-color: white;
+    border-left: 1px solid black;
+    width: 412px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    right: -412px;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#menu.active {
+    right: 0;
+}
+
+.button-svg {
+    background-color: transparent;
+    border: none;
+    position: absolute;
+    top: 25px;
+    right: 25px;
+}
+.js-div{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.js-div1, .js-div2{
+    
+    display: flex;
+    
+    
+}
+.js-div2{
+    gap: 54px;
+}
+.js-div1{
+    gap: 102px;
+}
+.js-h2{
+    color: var(--yellow-color);
+    font-family: "Popins", sans-serif;
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+.js-div1 h2, .js-div2 h2, .js-h2v{
+    color: var(--black-color);
+    font-family: "Popins", sans-serif;
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+.js-button{
+    background-color: var(--yellow-color);
+    color: white;
+    font-family: "Popins", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 100%;
+    letter-spacing: 0%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 81px 15px 45.5px;
+    gap: 5px;
+    border: none;
+    border-radius: 8px;
+}
+
+
+
+.container{
+    width: 100%;
+    margin: 0 auto;
+    max-width: 1250px;
+}
