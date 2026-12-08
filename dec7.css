@@ -253,7 +253,7 @@ footer{
     width: 195px;
     height: 83px;
 }
-.footer--d1-p, .footer--d1d1-s, .footer--d1d2-s, .footer--d1d3-s, .footer--d1d3-p, .div2--d a, .div3--d a{
+.footer--d1-p, .footer--d1d1-s, .footer--d1d2-s, .footer--d1d3-s, .footer--d1d3-p, .div2--d a, .div3--d a, .div4--d a{
      color: var(--black-color);
   font-family: "Popins", sans-serif;
     font-size: 18px;
