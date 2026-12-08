@@ -253,9 +253,22 @@ footer{
     width: 195px;
     height: 83px;
 }
-.footer--d1-d1, .footer--d1-d2, .footer--d1-d3{
+.footer--d1-p, .footer--d1d1-s, .footer--d1d2-s, .footer--d1d3-s, .footer--d1d3-p, .div2--d a{
+     color: var(--black-color);
+  font-family: "Popins", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0%; 
+}
+.footer--d1-d1, .footer--d1-d2{
     display: flex;
     align-items: center;
+    gap: 16px;
+}
+.footer--d1-d3{
+    display: flex;
+    align-items: flex-start;
     gap: 16px;
 }
 .div2, .div2--d{
@@ -267,7 +280,7 @@ footer{
 .div2{
     margin-top: 30px;
 }
-
+.div2--h3
 
 .div3, .div3--d{
     display: flex;
