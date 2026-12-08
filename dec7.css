@@ -280,7 +280,14 @@ footer{
 .div2{
     margin-top: 30px;
 }
-.div2--h3
+.div2--h3, .div3--h3{
+    color: var(--black-color);
+  font-family: "Popins", sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 100%;
+    letter-spacing: 0%; 
+}
 
 .div3, .div3--d{
     display: flex;
