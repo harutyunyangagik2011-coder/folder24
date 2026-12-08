@@ -145,8 +145,8 @@ main{
     
 }
 .section1{
-    flex: 1;
-    border: 1px solid black;
+  
+
     padding-top: 51px;
     display: flex;
     align-items: center;
@@ -156,7 +156,7 @@ main{
 .section1--d1{
     
     background-color: white;
-    border: 1px solid black;
+
     border-top-right-radius: 100px;
     display: flex;
     flex-direction: column;
@@ -200,12 +200,49 @@ h1{
     max-width: 201px;
 }
 .section2{
-    flex: 1;
+    padding-top: 200px;
+    display: flex;
+    gap: 45px;
+} 
+.s2-d1{
+    display: flex;
+    gap: 31px;
+}
+.s2-d1 img{
+    width: 80px;
+    height: 80px;
+    background-color: var(--yellow-color);
+}
+.s2-d1d-h2{
+    color: var(--black-color);
+  font-family: "Popins", sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 36px;
+    letter-spacing: 0%;   
+}
+
+
+.s2-d1d-s{
+    color: var(--black-color);
+  font-family: "Popins", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0%;   
 }
 
 
 
 
+
+
+footer{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 8px;
+}
 .container{
     width: 100%;
     margin: 0 auto;
