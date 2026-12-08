@@ -203,6 +203,7 @@ h1{
     padding-top: 200px;
     display: flex;
     gap: 45px;
+    padding-bottom: 100px;
 } 
 .s2-d1{
     display: flex;
@@ -253,7 +254,7 @@ h1{
     width: 195px;
     height: 83px;
 }
-.footer--d1-p, .footer--d1d1-s, .footer--d1d2-s, .footer--d1d3-s, .footer--d1d3-p, .div2--d a, .div3--d a, .div4--d a{
+.footer--d1-p, .footer--d1d1-s, .footer--d1d2-s, .footer--d1d3-s, .footer--d1d3-p, .div2--d a, .div3--d a, .div4--d a, h4{
      color: var(--black-color);
   font-family: "Popins", sans-serif;
     font-size: 18px;
@@ -318,6 +319,13 @@ h1{
     display: flex;
     gap: 24px;
     align-items: center;
+}
+.hrf{
+    margin-top: -261.5px;
+
+}
+h4{
+    margin-top: 30px;
 }
 .container{
     width: 100%;
