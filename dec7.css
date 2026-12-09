@@ -10,11 +10,15 @@
 a{
     text-decoration: none;
 }
+img{
+    width: 100%;
+}
 header{
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding-block: 10px;
+    gap: 20px;
 }
 nav{
     display: flex;
@@ -156,7 +160,7 @@ main{
 .section1--d1{
     
     background-color: white;
-
+    flex: 1;
     border-top-right-radius: 100px;
     display: flex;
     flex-direction: column;
@@ -166,6 +170,7 @@ main{
     padding-block: 50px;
     padding-left: 20px;
     justify-content: center;
+    margin-top: 70px;
     margin-bottom: 200px;
 }
 h1{
@@ -198,6 +203,9 @@ h1{
     align-items: center;
     padding: 15px 17px 15px 23px;
     max-width: 201px;
+}
+.section1--d2{
+    flex: 1.5;
 }
 .section2{
     padding-top: 200px;
@@ -327,8 +335,37 @@ h1{
 h4{
     margin-top: 30px;
 }
+
 .container{
     width: 100%;
     margin: 0 auto;
     max-width: 1250px;
 }
+
+
+
+
+
+
+@media(max-width: 1055px){
+    .section1{
+        flex-direction: column;
+    }
+    .section1--d1{
+        max-width: 1000px;
+        margin-right: 0;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
