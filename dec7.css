@@ -374,7 +374,18 @@ nav{
     display: flex;
 }
 }
-
+@media(max-width: 630px){
+    .footer-hero-div{
+        display: flex;
+        flex-direction: column;
+    }
+    .hrf{
+        display: none;
+    }
+    h4{
+        margin-bottom: 78px;
+    }
+}
 
 
 
