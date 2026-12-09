@@ -218,6 +218,7 @@ h1{
     display: flex;
     gap: 45px;
     padding-bottom: 100px;
+    align-items: center;
 } 
 .s2-d1{
     display: flex;
@@ -246,7 +247,10 @@ h1{
     line-height: 100%;
     letter-spacing: 0%;   
 }
-
+.s2-svg{
+    display: none;
+    
+}
 
 
 
@@ -386,7 +390,24 @@ nav{
         margin-bottom: 78px;
     }
 }
-
+@media(max-width: 412px){
+    .header--div{
+        display: none;
+    }
+    .section1{
+        flex-direction: column-reverse;
+    }
+    .s2-d{
+        display: none;
+    }
+    .s2-d1{
+        flex-direction: column;
+        align-items: center;
+    }
+    .s2-svg{
+        display: flex;
+    }
+}
 
 
 
